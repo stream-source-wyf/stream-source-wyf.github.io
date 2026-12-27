@@ -1,0 +1,29 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StreamのHome</title>
+<link rel="icon" href="/icons/avatar.svg"><link rel="stylesheet" href="/island.css">
+<body data-start="2026-12-25T00:00:00+08:00" data-soft="0.3">
+<header><button id="mode" aria-label="切换明暗"><svg viewBox="0 0 24 24"><path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/></svg></button>
+<nav><button>EN</button><button>CN</button></nav></header>
+<main><section class="posts"><h2><span data-en="Journal">文章</span><small>1 / 1</small></h2>
+<div class="scroll"><div class="list">
+<a href="/2026/12/27/hello-world/"><div><b>Hello World</b><time>2026.12.27</time></div><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></a>
+<a href="/2026/12/26/README/"><div><b>README</b><time>2026.12.26</time></div><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></a></div>
+<div class="pager">
+</div>
+<footer><span id="clock"></span><br>Powered by Hexo · Glass Island</footer></div></section>
+<div class="identity"><img width="122" src="/icons/avatar.svg"><h1>Stream-source-wyf</h1>
+<label class="soft"><span data-en="Softness">柔软度</span><output></output>
+<input id="soft" type="range" min="0" max="100" value="30"></label></div>
+<aside><section><h2><span data-en="Music">音乐</span><svg viewBox="0 0 24 24"><path d="M3 10v4m5-9v14m5-16v18m5-14v10m4-7v4"/></svg></h2>
+<div class="scroll"><button class="track" data-src="/Music/Blue%20Hour.mp3"><small>01</small>Blue Hour</button><button class="track" data-src="/Music/Still%20Water.mp3"><small>02</small>Still Water</button>
+<audio controls preload="metadata" src="/Music/Blue%20Hour.mp3"></audio></div></section>
+<section class="social"><h2 data-en="Links">联系</h2>
+
+<a target="_blank" rel="noopener" href="https://github.com/stream-source-wyf"><svg viewBox="0 0 24 24"><path d="M9 22v-4C1 18 1 8 5 6L5 2 10 4H14L19 2V6C23 8 23 18 15 18V22M9 20Q5 21 3 17"/></svg>GitHub</a>
+<a target="_blank" rel="noopener" href="https://qzone.qq.com/index.html"><svg viewBox="0 0 24 24"><path d="M5 12C5 -2 19 -2 19 12Q24 21 19 17Q18 20 15 20Q21 23 12 22Q3 23 9 20Q6 20 5 17Q0 21 5 12ZM6 12Q12 15 18 12M10 7V8M14 7V8"/></svg>QQ</a></section>
+<section class="weather"><h2><span data-en="Local weather">当地天气</span><svg viewBox="0 0 24 24"><path d="M6 20a5 5 0 0 1 0-10 7 7 0 0 1 13 3 3.5 3.5 0 0 1 0 7Z M5 6V3M2 8 1 7M8 5l2-2"/></svg></h2>
+<div id="conditions" role="status"></div>
+<div class="forecast"><a target="_blank" rel="noopener" href="https://open-meteo.com/">Open-Meteo</a><button id="locate" data-en="Refresh">重新定位</button></div></section></aside>
+
+<button id="restore" hidden data-en="Reset layout">恢复布局</button>
+</main><script src="/island.js"></script></body></html>

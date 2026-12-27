@@ -1,0 +1,74 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>README</title>
+<link rel="icon" href="/icons/avatar.svg"><link rel="stylesheet" href="/island.css">
+<body data-start="2026-12-25T00:00:00+08:00" data-soft="0.3">
+<header><button id="mode" aria-label="切换明暗"><svg viewBox="0 0 24 24"><path d="M21 14A9 9 0 0 1 10 3a9 9 0 1 0 11 11Z"/></svg></button>
+<nav><button>EN</button><button>CN</button></nav></header>
+<main><article><a href="/" data-en="Back home">返回首页</a><h1>README</h1><time>2026.12.26</time><p>markdown</p>
+<h1 id="Glass-Island"><a href="#Glass-Island" class="headerlink" title="Glass Island"></a>Glass Island</h1><blockquote>
+<p>A glassmorphism Hexo theme with draggable windows, inertial motion, built-in music player, Open-Meteo weather, and liquid glass rendering.<br>玻璃拟态 Hexo 主题：可拖拽窗口、惯性滑行、内置音乐播放器、Open-Meteo 实时天气、液态玻璃渲染。</p>
+</blockquote>
+<p><img src="/preview.png" alt="preview"></p>
+<h2 id="Features-特性"><a href="#Features-特性" class="headerlink" title="Features &#x2F; 特性"></a>Features &#x2F; 特性</h2><ul>
+<li><strong>Liquid Glass rendering</strong> — backdrop blur + edge refraction highlights + pointer-following light + drag velocity deformation</li>
+<li><strong>Glassmorphism UI</strong> — frosted glass panels, layered highlights, soft shadows, light&#x2F;dark toggle</li>
+<li><strong>Draggable windows</strong> — drag by title bar, inertial glide on release, double-click reset, Esc reset all</li>
+<li><strong>Responsive layout</strong> — mobile single column; 600–950px two columns; &gt;950px desktop layout</li>
+<li><strong>Built-in music player</strong> — auto-scans <code>source/Music/*.mp3</code>, stops on article switch</li>
+<li><strong>Open-Meteo weather</strong> — browser Geolocation (optional) + no-API-key Open-Meteo; falls back to configured city&#x2F;cache when denied or offline</li>
+<li><strong>Pure-draw weather icons</strong> — custom-drawn SVG&#x2F;Canvas icons, no emoji</li>
+<li><strong>i18n</strong> — EN &#x2F; ZH-CN interface switching, independent of article content</li>
+<li><strong>Minimal config</strong> — <code>github</code>, <code>qq</code>, <code>start</code>, <code>softness</code>, <code>weather</code></li>
+</ul>
+<h2 id="Requirements-环境要求"><a href="#Requirements-环境要求" class="headerlink" title="Requirements &#x2F; 环境要求"></a>Requirements &#x2F; 环境要求</h2><ul>
+<li>Hexo 6.x &#x2F; 7.x &#x2F; 8.x</li>
+<li>Node.js 18+</li>
+<li>Plugins:</li>
+</ul>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">npm install hexo-renderer-ejs hexo-generator-index hexo-renderer-marked hexo-generator-archive</span><br></pre></td></tr></table></figure>
+
+<p>Installation &#x2F; 安装</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">cd</span> your-hexo-site/themes</span><br><span class="line">git <span class="built_in">clone</span> https://github.com/stream-source-wyf/Hexo-Theme-Glass-Island.git glass-island</span><br></pre></td></tr></table></figure>
+
+<p>站点 _config.yml：</p>
+<figure class="highlight yaml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="attr">theme:</span> <span class="string">glass-island</span></span><br><span class="line"><span class="attr">url:</span> <span class="string">https://name.github.io/blog</span></span><br><span class="line"><span class="attr">root:</span> <span class="string">/blog/</span>   <span class="comment"># 根站用 /</span></span><br></pre></td></tr></table></figure>
+
+<p>构建：</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">npm install</span><br><span class="line">npx hexo clean</span><br><span class="line">npx hexo generate</span><br><span class="line">npx hexo server</span><br></pre></td></tr></table></figure>
+
+<p>Configuration &#x2F; 配置</p>
+<p>themes&#x2F;glass-island&#x2F;_config.yml：</p>
+<figure class="highlight yaml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br></pre></td><td class="code"><pre><span class="line"><span class="attr">github:</span> <span class="string">https://github.com/yourname</span></span><br><span class="line"><span class="attr">qq:</span> <span class="string">https://wpa.qq.com/msgrd?v=3&amp;uin=123456789&amp;site=qq&amp;menu=yes</span></span><br><span class="line"><span class="attr">start:</span> <span class="number">2026-12-25</span></span><br><span class="line"><span class="attr">softness:</span> <span class="number">1.0</span></span><br><span class="line"></span><br><span class="line"><span class="attr">weather:</span></span><br><span class="line">  <span class="attr">enable:</span> <span class="literal">true</span></span><br><span class="line">  <span class="attr">default_city:</span> <span class="string">Ningbo</span></span><br><span class="line">  <span class="attr">language:</span> <span class="string">zh</span></span><br><span class="line">  <span class="attr">refresh_minutes:</span> <span class="number">30</span></span><br></pre></td></tr></table></figure>
+
+<p>素材替换</p>
+<p>· 背景：source&#x2F;icons&#x2F;background.png<br>· 头像：source&#x2F;icons&#x2F;avatar.svg<br>· 音乐：source&#x2F;Music&#x2F;*.mp3</p>
+<p>转码：</p>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">ffmpeg <span class="attr">-i</span> input.flac <span class="attr">-b</span>:a 160k <span class="string">&quot;source/Music/track.mp3&quot;</span></span><br></pre></td></tr></table></figure>
+
+<p>Liquid Glass &#x2F; 液态玻璃说明</p>
+<p>Glass Island 的液态玻璃层由纯前端实现，不依赖重型 WebGL 框架：</p>
+<p>· 背景模糊与色彩增强<br>· 边缘折射&#x2F;高光带<br>· 指针跟随光源（–light-x &#x2F; –light-y）<br>· 拖动速度形变与阻尼惯性<br>· 低性能&#x2F;触屏设备自动降级为轻量模糊与静态高光</p>
+<p>Weather &#x2F; 天气</p>
+<p>使用 Open-Meteo，无需 API Key：</p>
+<p>· 浏览器 navigator.geolocation 获取经纬度<br>· 拒绝定位&#x2F;超时&#x2F;离线时回退默认城市或本地缓存<br>· 映射 WMO weather code 到纯绘制图标（无 emoji）<br>· 支持中英文文案</p>
+<p>Interaction &#x2F; 交互</p>
+<p>· 按住标题栏拖动，松手惯性滑行<br>· 双击标题复位单窗<br>· Esc 复位全部<br>· 窗口限制在可视区域<br>· 改变视口宽度自动复位<br>· 手机竖屏单列；600–950px 横屏双列；&gt;950px 桌面布局</p>
+<p>License &#x2F; 许可证</p>
+<p>代码部分采用 GNU General Public License v2.0 (GPL-2.0)，详见 LICENSE。</p>
+<p>source&#x2F;Music、图片、字体等素材不自动继承代码许可证，仅允许上传你有权发布的素材；版权归各自作者所有。</p>
+<p>Credits &#x2F; 致谢</p>
+<p>· Built with Hexo<br>· Theme concept &amp; code: stream-source-wyf<br>· Powered by GPT-6.5 Astra &#x2F; Claude pairing</p>
+<pre><code>
+---
+
+### 写入并推
+```bash
+cd ~/Hexo/hexo-starter/themes/glass-island
+nano README.md
+# 粘贴全文保存
+git add README.md
+git commit -m &quot;docs: restore full Glass Island README&quot;
+git push
+</code></pre>
+</article>
+</main><script src="/island.js"></script></body></html>
